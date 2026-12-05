@@ -111,4 +111,4 @@ L'outil compare les entreprises à l'intérieur d'une même ville : deux fiches 
 
 ---
 
-Projet réalisé par Driss Ait-Chaite, développeur freelance en automatisation et IA. Contact : [Malt](https://www.malt.fr/profile/drissaitchaite)
+Projet réalisé par Driss Ait-Chaite, développeur freelance en automatisation et IA. Contact : [Malt](https://www.malt.fr/profile/drissaitchaite) · [LinkedIn](https://www.linkedin.com/in/drissaitchaite)
