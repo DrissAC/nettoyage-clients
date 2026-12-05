@@ -1,0 +1,6 @@
+pandas>=2.2
+openpyxl>=3.1
+rapidfuzz>=3.0
+phonenumbers>=8.13
+# Tests
+pytest>=8.0

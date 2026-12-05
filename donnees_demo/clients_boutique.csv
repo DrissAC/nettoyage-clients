@@ -1,0 +1,188 @@
+company,first_name,last_name,email,phone,address,zip,city,created_at
+Ferme du Muolin,Élodie,Andrieu,elodie.andrieu@fermedumoulin.com,0199928734,72 rue des Écoles,6000,NICE,2025-06-01 00:00:00
+librairie de la gare,Inès,Perrin,ines96@outlook.fr,139901920,31 avenue de la Gare,37000,TOURS,2024-09-23 00:00:00
+Librairie du Lac,Sarah,Bernard, sarah.bernard@librairiedulac.fr ,06.76.12.69.11,,2100,SAINT-QUENTIN,2025-01-30 00:00:00
+Brasserie Du Moulin SA,Hugo,Durand,hugo.durand@brasseriedumoulin.com,07 33 40 64 60,54 rue des Écoles,35000,Rennes,2025-01-12 00:00:00
+Agence Beauséjour,Céline,Lemaire,celine.lemaire@agencebeausejour.fr,0033416845508,3 rue de la République,09100,pamiers,2024-07-21 00:00:00
+CAVE DU MARCHÉ,Lucas,Chevalier,lucas.chevalier@cavedumarche.com,0033174760164,5 place du Marché,67000,Strasbourg,2024-08-02 00:00:00
+ATELIER SAINT-ROCH (SASU),Claire,Guérin, claire59@orange.fr ,+33 4 99 23 23 64,116 chemin des Vignes,67000,Strasbourg,2024-08-12 00:00:00
+Boulangerie du Lac,Thomas,Henry,thomas.henry@boulangeriedulac.fr,03 79 15 29 45,116 rue Pasteur,35000,Rennes,2025-06-08 00:00:00
+Atelier du Marche,Laura,Durand,laura6@laposte.net,0281269134,,05000,Gap,2025-03-17 00:00:00
+  Brasserie Bellevue ,Sarah,Andrieu,sarah78@laposte.net,09.45.13.71.34,99 rue des Écoles,33000,bordeaux,2025-12-19 00:00:00
+Bureau eBllevue SAS,Thomas,Dubois,thomas.dubois@bureaubellevue.fr,02 16 31 49 78,53 boulevard Victor Hugo,02100,saint-quentin,2024-12-07 00:00:00
+Boulangerie Lumière,Sophie,Rousseau,sophie83@orange.fr,657508063,48 avenue de la Gare,05000,GAP,2024-06-07 00:00:00
+FROMAGERIE DES TILLEULS SASU,Inès,Morel,ines50@gmail.com,0920605415,75 avenue de la Gare,35000,RENNES,2023-11-10 00:00:00
+SAS Cliniuqe Beauséjour,Camille,Robin,camille.robin@cliniquebeausejour.com,+33 9 46 75 08 89,59 rue Nationale,64100,Bayonne,2025-02-16 00:00:00
+Librairie Vauban,Inès,Muller,ines.muller@librairievauban.com,0446256422,7 rue du Moulin,59000,LILLE,2023-06-28 00:00:00
+SASU bureau sainte-anne,Émilie,Durand, emilie.durand@bureausainteanne.fr ,05 64 88 88 45,119 rue des Écoles,9100,PAMIERS,2025-01-13 00:00:00
+SAS   Menuiserie du Marché ,Nadia,Lemaire,nadia.lemaire@menuiseriedumarche.com,01.57.24.82.41,6 boulevard Victor Hugo,31000,Toulouse,2025-09-29 00:00:00
+Garage ud Lac SARL,Hugo,Martin, hugo.martin@garagedulac.com ,988650386,23 avenue de la Gare,1000,BOURG-EN-BRESSE,2023-10-18 00:00:00
+Transports de la Gare,Élodie,Lemaire,elodie10@laposte.net,+33 3 83 47 79 95,,69003,LYON,2025-06-01 00:00:00
+  Imprimerie des Tilleuls ,Sophie,Lambert,sophie58@laposte.net,0033695670489,44 rue Nationale,64100,BAYONNE,2024-11-27 00:00:00
+  Menuiserie Saint-Roch  SASU,Manon,Lambert,manon.lambert@menuiseriesaintroch.fr,0439178252,,13006,marseille,2023-12-24 00:00:00
+SASU Garage de la Gare,Chloé,Mercier,chloe96@orange.fr,949585875,120 avenue de la Gare,13006,MARSEILLE,2024-05-14 00:00:00
+Studio des Arts,Antoine,Robin,antoine64@orange.fr,0656951455,81 rue des Écoles,5000,GAP,2025-04-27 00:00:00
+AGENCE DU PORT,Nadia,Dubois,nadia.dubois@agenceduport.com,0378531361,14 chemin des Vignes,31000,TOULOUSE,2024-05-26 00:00:00
+TRANSPORTS MONTCLAIR EURL,Camille,Morel,camille.morel@transportsmontclair.fr,+33 2 89 88 08 60,51 rue de la République,6000,Nice,2023-04-21 00:00:00
+Fromagerie Des Vignes,Pierre,Bernard,pierre.bernard@fromageriedesvignes.fr,0547272623,30 chemin des Vignes,37000,tours,2024-05-10 00:00:00
+agence vauban,Julien,Simon,julien.simon@agencevauban.fr,06.41.20.73.29,72 place du Marché,74000,annecy,2024-08-09 00:00:00
+FERME BELLEVUE,Camille,Fontaine,camille.fontaine@fermebellevue.com,0033522942714,56 boulevard Victor Hugo,44000,Nantes,2023-05-19 00:00:00
+Maison Des Vignes,Antoine,Laurent,antoine.laurent@maisondesvignes.com,275138933,109 avenue Jean Jaurès,13006,MARSEILLE,2025-11-23 00:00:00
+  Maison Beauséjour ,Mehdi,Bonnet,mehdi.bonnet@maisonbeausejour.fr,413084015,,44000,NANTES,2024-04-12 00:00:00
+EURL   Agence Saint-Roch ,Olivier,Garcia,olivier.garcia@agencesaintroch.fr,05.78.22.38.37,2 rue des Écoles,44000,Nantes,2024-10-11 00:00:00
+Pharmacie eds Arts,Laura,Mercier, laura.mercier@pharmaciedesarts.fr ,02 23 09 13 79,61 place du Marché,74000,ANNECY,2023-08-28 00:00:00
+LIBRAIRIE LUMIÈRE,Karim,Muller,karim78@free.fr,0033754089878,98 rue Pasteur,34000,MONTPELLIER,2024-04-28 00:00:00
+  Brasserie Bellevue ,Sarah,Andrieu,sarah78@laposte.net,09 45 13 71 34,99 rue des Écoles,33000,Bordeaux,2025-12-22 00:00:00
+domaine du marché SASU,Hugo,Lefebvre,hugo.lefebvre@domainedumarche.fr,0033946802049,18 rue de la République,31000,Toulouse,2024-06-29 00:00:00
+Les Jardins des Arts (SASU),Mathieu,Roux,mathieu.roux@lesjardinsdesarts.com,0033390082930,115 chemin des Vignes,67000,STRASBOURG,2023-07-28 00:00:00
+Cave Saint-Roch,Élodie,Simon,elodie.simon@cavesaintroch.fr,698320485,64 rue de la République,29200,Brest,2026-01-24 00:00:00
+Menuiserie ud Lac,Élodie,Roux,elodie.roux@menuiseriedulac.fr,0398919485,115 avenue de la Gare,75011,Paris,2025-04-29 00:00:00
+bureau du port,Camille,Roux,camille.rouxbureauduport.fr,07.51.08.76.25,117 rue de la République,2100,saint-quentin,2024-11-12 00:00:00
+  Boulangerie Montclair ,Laura,Rousseau,laura.rousseau@boulangeriemontclair.fr,0114764073,13 place du Marché,5000,GAP,2023-11-30 00:00:00
+Garage des Remparts EURL,Émilie,Andrieu,emilie.andrieu@garagedesremparts.fr,+33 5 69 72 57 98,33 rue Pasteur,33000,Bordeaux,2025-06-01 00:00:00
+  Clinique des Arts  SARL,Romain,Lefebvre,romain.lefebvre@cliniquedesarts.fr,0189714157,99 rue Pasteur,13006,Marseille,2025-09-30 00:00:00
+CLINIQUE BELLEVUE,Claire,Bernard,claire.bernard@cliniquebellevue.fr,06 57 45 94 11,6 rue de la République,35000,rennes,2025-11-11 00:00:00
+Menuiserie Vauban,Nadia,Andrieu,nadia.andrieu@menuiserievauban.fr,0724581786,57 boulevard Victor Hugo,21000,DIJON,2024-02-18 00:00:00
+GARAGE FONTVIEILLE,Julien,Lambert,julien.lambert@garagefontvieille.fr,574773101,79 avenue Jean Jaurès,21000,DIJON,2026-05-10 00:00:00
+ATELIER BEAUSÉJOUR,Manon,Robin,manon.robin@atelierbeausejour.com,07 21 02 94 98,73 rue des Écoles,1000,Bourg-en-Bresse,2024-10-24 00:00:00
+GARAGE SAINTE-ANNE SAS,Manon,Guérin, manon.guerin@garagesainteanne.com ,05 55 86 94 56,31 rue du Moulin,1000,Bourg en Bresse,2024-05-11 00:00:00
+Brasserie Lumière SASU,Julien,Rousseau,julien.rousseau@brasserielumiere.com,0033515011789,108 avenue Jean Jaurès,9100,Pamiers,2025-08-15 00:00:00
+Les Jardins Saint-Roch,Romain,Robin,romain.robin@lesjardinssaintroch.fr,02 41 45 20 62,36 rue Pasteur,44000,nantes,2025-03-13 00:00:00
+librairie du marché EURL,Aurélie,Blanc,aurelie.blanclibrairiedumarche.com,0033795246002,33 place du Marché,37000,Tours,2025-09-08 00:00:00
+cave montclair SA,Antoine,Perrin,antoine.perrin@cavemontclair.fr,+33 5 45 63 19 47,40 avenue Jean Jaurès,9100,Pamiers,2026-04-21 00:00:00
+Stduio Vauban,Sébastien,Moreau,sebastien.moreau@studiovauban.com,968082692,37 avenue Jean Jaurès,67000,Strasbourg,2024-11-03 00:00:00
+  Imprimerie Beauséjour  SARL,Mathieu,Guérin,mathieu27@orange.fr,09 44 30 35 09,41 rue du Moulin,21000,Dijon,2024-06-20 00:00:00
+AGENCE HORIZON,Nadia,Bonnet,nadia.bonnet@agencehorizon.fr,0033167003040,15 rue du Moulin,6000,nice,2023-08-23 00:00:00
+Maiosn du Marché,Damien,Chevalier,damien.chevalier@maisondumarche.fr,07 94 58 16 22,46 avenue de la Gare,31000,TOULOUSE,2025-04-13 00:00:00
+SARL Menuiserie Calirval,Mehdi,Henry,mehdi.henry@menuiserieclairval.fr,0033358225472,59 rue Pasteur,02100,Saint-Quentin,2024-05-10 00:00:00
+Domaine Lumiere,Élodie,Garcia,elodie91@free.fr,0363075844,48 avenue Jean Jaurès,09100,Pamiers,2024-03-11 00:00:00
+Imprimerie des Vignes,Camille,Girard,camille.girard@imprimeriedesvignes.fr,06.25.46.78.99,116 place du Marché,13006,MARSEILLE,2024-10-19 00:00:00
+cave beauséjour SASU,Sophie,Dubois,sophie29@free.fr,0033664988991,107 rue du Moulin,13006,marseille,2024-04-29 00:00:00
+Cabinet Sainte-Anne (SASU),Romain,Blanc,romain.blanc@cabinetsainteanne.com,06.40.06.17.54,83 rue Nationale,2100,SAINT-QUENTIN,2026-04-21 00:00:00
+  Studio du Marché  SASU,Thomas,Benali,thomas.benali@studiodumarche.fr,04.35.34.91.38,,29200,Brest,2025-09-05 00:00:00
+Pharmacie des Tilleuls,Sébastien,Fontaine,sebastien.fontaine@pharmaciedestilleuls.fr,0362170303,70 rue Nationale,1000,Bourg-en-Bresse,2025-02-11 00:00:00
+Maison Montclair EURL,Sarah,Mercier,sarah.mercier@maisonmontclair.com,732924358,110 avenue Jean Jaurès,13006,marseille,2025-04-15 00:00:00
+Clinique Du Parc SAS,Julien,Benali, julien.benali@cliniqueduparc.com ,+33 5 23 34 27 09,116 rue des Écoles,13006,MARSEILLE,2025-12-16 00:00:00
+Brasserie Vauban SARL,Pierre,Girard, pierre38@orange.fr ,0522715118,45 place du Marché,64100,bayonne,2025-04-07 00:00:00
+Domaine des Remparts,Olivier,Girard,olivier.girard@domainedesremparts.com,199475391,111 rue de la République,6000,Nice,2024-03-08 00:00:00
+CAVE DE LA GARE,Yanis,Bonnet,yanis.bonnet@cavedelagare.com,03.76.87.58.26,67 boulevard Victor Hugo,5000,Gap,2023-05-10 00:00:00
+SARL   Boulangerie Horizon ,Mehdi,Blanc,mehdi.blanc@boulangeriehorizon.fr,0033267948325,51 place du Marché,67000,STRASBOURG,2024-12-24 00:00:00
+  Atelier du Parc ,Olivier,Moreau,olivier.moreau@atelierduparc.fr,03 13 62 53 42,96 place du Marché,75011,Paris,2024-05-10 00:00:00
+boulangerie des remparts (SAS),Julien,Durand, julien13@outlook.fr ,04.66.65.59.13,,35000,RENNES,2024-03-30 00:00:00
+Buraeu du Parc,Pierre,Dubois,pierre.dubois@bureauduparc.fr,0033989756733,76 rue Pasteur,31000,toulouse,2023-08-24 00:00:00
+FROMAGERIE DU PARC,Céline,Laurent,celine.laurent@fromagerieduparc.fr,0553951861,1 place du Marché,13006,Marseille,2024-04-16 00:00:00
+  Ferme des Arts  SARL,Inès,Simon,ines.simon@fermedesarts.com,0033256242240,,69003,LYON,2025-01-01 00:00:00
+ferme vauban,Yanis,Andrieu,yanis.andrieu@fermevauban.fr,443799910,44 place du Marché,2100,SAINT-QUENTIN,2024-08-07 00:00:00
+PHARMACIE SAINT-ROCH SARL,Nicolas,Faure,nicolas.faure@pharmaciesaintroch.fr,02.54.95.13.22,92 boulevard Victor Hugo,06000,Nice,2024-02-24 00:00:00
+  Cave Lumière  SA,Inès,Guérin,ines.guerin@cavelumiere.com,0278206668,,74000,ANNECY,2023-11-27 00:00:00
+MAISON DES TILLEULS,Léa,Perrin,lea.perrin@maisondestilleuls.fr,0424438141,23 rue Pasteur,09100,Pamiers,2025-10-01 00:00:00
+Atelier Du Moulin,Élodie,Benali,elodie.benali@atelierdumoulin.fr,+33 7 48 61 04 49,60 boulevard Victor Hugo,59000,lille,2024-01-10 00:00:00
+  Maison Vauban  (SA),Chloé,Martin,chloe54@laposte.net,+33 1 45 80 00 53,27 avenue Jean Jaurès,74000,annecy,2023-10-14 00:00:00
+Garage des Arts,Émilie,Benali,emilie.benali@garagedesarts.com,+33 6 98 70 39 87,113 rue de la République,02100,Saint Quentin,2023-11-29 00:00:00
+cave du lac,Chloé,Lambert,chloe.lambert@cavedulac.fr,05 34 91 60 12,64 boulevard Victor Hugo,35000,RENNES,2024-06-22 00:00:00
+SASU Clinique du Moulin,Olivier,Lefebvre,olivier.lefebvre@cliniquedumoulin.com,0033244703336,29 place du Marché,33000,Bordeaux,2024-07-03 00:00:00
+Imprmierie Fontvieille,Sophie,Roux,sophie.roux@imprimeriefontvieille.fr,05.89.69.90.49,29 rue Pasteur,74000,annecy,2024-04-06 00:00:00
+Clinique Clairavl,Aurélie,Fontaine,aurelie.fontaine@cliniqueclairval.fr,670037207,20 rue des Écoles,05000,gap,2024-06-10 00:00:00
+Menuiserie Horizon SARL,Thomas,Mercier,thomas26@orange.fr,552162826,44 avenue Jean Jaurès,31000,Toulouse,2026-04-10 00:00:00
+Cave Bellevue EURL,Aurélie,Henry,aurelie92@gmail.com,+33 1 81 14 61 29,30 boulevard Victor Hugo,74000,Annecy,2024-09-18 00:00:00
+Cave des Tilleuls SARL,Olivier,Laurent,olivier.laurent@cavedestilleuls.fr,05 75 61 07 52,12 rue des Écoles,59000,LILLE,2025-08-13 00:00:00
+Impriemrie Vauban EURL,Sophie,Muller,sophie.muller@imprimerievauban.fr,0033313139804,55 rue Pasteur,33000,BORDEAUX,2023-08-06 00:00:00
+Maison Sainte-Anne EURL,Sébastien,Perrin,sebastien.perrin@maisonsainteanne.com,04 36 06 40 65,114 rue Nationale,2100,saint-quentin,2024-08-17 00:00:00
+Brasserie des Vignes (SARL),Manon,Roux,manon.roux@brasseriedesvignes.f,+33 9 95 93 68 68,88 rue du Moulin,29200,brest,2025-05-10 00:00:00
+Agence Clairval,Thomas,Guérin,thomas18@laposte.net,+33 5 77 22 03 64,113 rue des Écoles,5000,gap,2025-07-11 00:00:00
+EURL Bureau Beausejour,Léa,Blanc,lea.blanc@bureaubeausejour.f,0033714640089,91 avenue de la Gare,44000,Nantes,2026-07-28 00:00:00
+Domaien des Tilleuls SASU,Karim,Martin,karim.martin@domainedestilleuls.fr,+33 9 38 54 99 45,48 boulevard Victor Hugo,69003,LYON,2025-05-07 00:00:00
+Transports du Marché,Inès,Chevalier,ines48@gmail.com,388424042,76 rue Pasteur,2100,SAINT-QUENTIN,2025-10-07 00:00:00
+Imprimerie Clairval EURL,Antoine,Perrin,antoine.perrin@imprimerieclairval.fr,0033127043826,,1000,BOURG-EN-BRESSE,2024-09-11 00:00:00
+Garage du aMrché,Thomas,Gauthier, thomas.gauthier@garagedumarche.com ,04 84 41 76 38,111 rue Nationale,9100,PAMIERS,2023-12-16 00:00:00
+SARL Brasserie du Prac,Lucas,Rousseau,lucas.rousseau@brasserieduparc.fr,290542041,63 rue du Moulin,75011,PARIS,2024-04-18 00:00:00
+menuiserie beauséjour,Romain,Michel,romain34@laposte.net,+33 7 76 98 10 20,53 place du Marché,9100,PAMIERS,2023-06-28 00:00:00
+SAS Ferme du Marché,Aurélie,Michel,aurelie29@laposte.net,+33 7 47 70 56 63,107 rue du Moulin,2100,SAINT-QUENTIN,2023-08-22 00:00:00
+SA studio de la gare,Romain,Benali,romain.benali@studiodelagare.fr,07.16.31.79.15,16 avenue de la Gare,2100,Saint Quentin,2025-04-17 00:00:00
+GARAGE DES VIGNES SASU,Claire,Martin,claire.martin@garagedesvignes.com,05 23 33 10 72,56 place du Marché,29200,Brest,2026-05-02 00:00:00
+Cabinet des Vigens,Nadia,Benali,nadia.benali@cabinetdesvignes.fr,09 52 17 56 56,,31000,TOULOUSE,2024-01-21 00:00:00
+CLINIQUE LUMIÈRE SAS,Laura,Guérin,laura.guerin@cliniquelumiere.com,05.45.62.35.65,,69003,Lyon,2025-03-31 00:00:00
+Cabinet Lumiere,Romain,Lambert,romain.lambert@cabinetlumiere.com,02 23 23 17 28,13 avenue de la Gare,6000,NICE,2026-07-18 00:00:00
+Le sJardins du Lac,Élodie,Roux,elodie55@free.fr,343599229,74 avenue Jean Jaurès,1000,BOURG-EN-BRESSE,2023-12-01 00:00:00
+SAS   Ferme des Remparts ,Pierre,Mercier,pierre.mercier@fermedesremparts.fr,05.66.30.91.26,6 boulevard Victor Hugo,75011,Paris,2025-04-28 00:00:00
+SASU Bureau du Marché,Mathieu,Laurent, mathieu.laurent@bureaudumarche.com ,04.44.02.21.53,76 avenue de la Gare,74000,annecy,2025-11-04 00:00:00
+LIBRAIRIE DU MOULIN SAS,Céline,Lemaire, celine.lemaire@librairiedumoulin.com ,946850933,,13006,MARSEILLE,2024-06-18 00:00:00
+SARL les jardins vauban,Sébastien,Girard,sebastien.girard@lesjardinsvauban.com,+33 6 17 58 72 96,55 avenue de la Gare,31000,Toulouse,2026-01-27 00:00:00
+Les Jardins Lumière (SARL),Céline,Guérin,celine15@gmail.com,323532322,101 avenue Jean Jaurès,31000,TOULOUSE,2026-07-23 00:00:00
+Studio Montcalir SASU,Laura,Chevalier,laura.chevalier@studiomontclair.com,0179717582,76 chemin des Vignes,01000,BOURG-EN-BRESSE,2023-07-15 00:00:00
+atelier du lac,Aurélie,Guérin,aurelie.guerin@atelierdulac.com,02 80 12 83 96,55 rue du Moulin,33000,Bordeaux,2024-03-25 00:00:00
+atelier du port SA,Hugo,Faure,hugo.faure@atelierduport.com,516784528,16 rue Nationale,31000,TOULOUSE,2023-05-26 00:00:00
+Clinique de la Gare SARL,Antoine,Muller,antoine.muller@cliniquedelagare.com,954987096,30 rue Pasteur,44000,NANTES,2023-05-21 00:00:00
+Maison Des Arts,Mehdi,Mercier,mehdi.mercier@maisondesarts.fr,05.78.97.47.90,76 rue du Moulin,06000,NICE,2025-11-28 00:00:00
+Librairie Clairval SASU,Émilie,Girard,emilie.girard@librairieclairval.fr,0735407316,116 avenue de la Gare,2100,Saint-Quentin,2023-05-06 00:00:00
+Imprimerie Fontvieille,Sophie,Roux,sophie.roux@imprimeriefontvieille.fr,+33 5 89 69 90 49,29 rue Pasteur,74000,Annecy,2024-06-27 00:00:00
+SA Menuiserie de la Gare,Julien,Morel, julien.morel@menuiseriedelagare.com ,05.57.33.12.05,61 rue du Moulin,5000,gap,2023-06-18 00:00:00
+Les Jardins Horizon SA,Karim,Mercier,karim23@gmail.com,+33 5 57 17 18 10,110 rue Pasteur,21000,DIJON,2023-09-06 00:00:00
+EURL Maison du Port,Damien,Mercier,damien7@orange.fr,+33 4 13 62 14 60,93 rue Pasteur,69003,lyon,2025-08-02 00:00:00
+  Les Jardins Clairval  SAS,Nicolas,Michel,nicolas.michel@lesjardinsclairval.com,0259720543,12 avenue de la Gare,34000,montpellier,2023-03-09 00:00:00
+Imprimerie Montclair,Mathieu,Fontaine,mathieu.fontaine@imprimeriemontclair.com,05 93 66 28 67,9 avenue Jean Jaurès,29200,BREST,2025-06-03 00:00:00
+  Atelier des Tilleuls  SAS,Sophie,Andrieu, sophie.andrieu@atelierdestilleuls.fr ,07 61 47 46 85,115 avenue de la Gare,44000,NANTES,2023-06-29 00:00:00
+  Imprimerie de la Gare  SAS,Sarah,Mercier,sarah.mercier@imprimeriedelagare.fr,+33 7 84 39 54 78,34 avenue Jean Jaurès,6000,Nice,2025-09-20 00:00:00
+  Librairie Horizon  SAS,Nadia,Roux,nadia.roux@librairiehorizon.fr,04.86.87.63.66,30 rue Pasteur,31000,toulouse,2025-11-12 00:00:00
+BOULANGERIE SAINT-ROCH,Aurélie,Chevalier,aurelie.chevalier@boulangeriesaintroch.com,971175373,75 chemin des Vignes,44000,NANTES,2024-02-23 00:00:00
+SA Imprimerie Sainte-Anne,Céline,Gauthier,celine39@gmail.com,638282936,,33000,bordeaux,2024-10-14 00:00:00
+Boulangerie Du Moulin SA,Pauline,Benali,pauline.benali@boulangeriedumoulin.fr,0033988153201,,1000,bourg-en-bresse,2024-11-09 00:00:00
+FROMAGERIE FONTVIEILLE (SARL),Lucas,Bonnet,lucas.bonnet@fromageriefontvieille.com,+33 3 23 54 05 93,,2100,Saint Quentin,2025-05-02 00:00:00
+fromagerie montclair (SARL),Nicolas,Durand, nicolas.durand@fromageriemontclair.fr ,0973355301,20 avenue Jean Jaurès,6000,Nice,2023-06-03 00:00:00
+domaine clairval SAS,Sophie,Lefebvre,sophie.lefebvre@domaineclairval.fr,05 26 09 17 92,25 place du Marché,13006,MARSEILLE,2023-09-29 00:00:00
+Boulangerie de al Gare SASU,Nicolas,Garcia,nicolas.garcia@boulangeriedelagare.fr,0033278695317,116 rue Pasteur,59000,LILLE,2026-03-20 00:00:00
+MENUISERIE SAINTE-ANNE,Camille,Bonnet, camille.bonnet@menuiseriesainteanne.com ,0033799478231,16 rue Nationale,44000,Nantes,2025-07-26 00:00:00
+studio des remparts EURL,Sébastien,Robin,sebastien.robin@studiodesremparts.fr,0670998078,87 chemin des Vignes,9100,Pamiers,2024-09-29 00:00:00
+Brasserie Saint-Roch,Mathieu,Garcia,mathieu16@laposte.net,0458140861,88 rue Nationale,59000,lille,2026-06-12 00:00:00
+brasserie du marché SASU,Lucas,Fontaine,lucas.fontaine@brasseriedumarche.com,0746496063,,9100,Pamiers,2023-12-04 00:00:00
+Domaine du Port (SAS),Élodie,Garcia,elodie.garcia@domaineduport.fr,09 32 51 60 68,107 rue des Écoles,1000,Bourg-en-Bresse,2024-05-22 00:00:00
+FROMAGERIE HORIZON,Mehdi,Martin,mehdi.martin@fromageriehorizon.fr,375588449,,67000,STRASBOURG,2025-04-04 00:00:00
+SARL Transports Lumiere,Nadia,Bonnet,nadia.bonnet@transportslumiere.com,02.70.95.01.01,83 rue des Écoles,74000,ANNECY,2025-03-09 00:00:00
+boulangerie sainte-anne SARL,Pauline,Mercier,pauline77@orange.fr,04.57.24.45.35,80 rue du Moulin,34000,montpellier,2025-07-17 00:00:00
+CABINET DE LA GARE,Antoine,Fontaine,antoine.fontaine@cabinetdelagare.fr,0616474620,78 avenue de la Gare,75011,PARIS,2024-09-19 00:00:00
+Domaine du Moulin,Olivier,Laurent,olivier.laurent@domainedumoulin.com,0033716186663,,74000,annecy,2024-06-09 00:00:00
+Cabinet Des Remparts EURL,Olivier,Simon,olivier.simon@cabinetdesremparts.com,648347255,34 place du Marché,13006,Marseille,2025-01-14 00:00:00
+Studio Cliarval SA,Sébastien,Moreau,sebastien.moreaustudioclairval.com,06.50.75.81.28,58 rue des Écoles,33000,Bordeaux,2025-08-20 00:00:00
+AGENCE DU PARC,Thomas,Roux,thomas.rouxagenceduparc.fr,0033961795821,80 boulevard Victor Hugo,1000,bourg-en-bresse,2025-03-26 00:00:00
+  Brasserie Fontvieille ,Romain,Simon,romain.simon@brasseriefontvieille.fr,04.59.52.34.83,45 rue Pasteur,33000,BORDEAUX,2024-05-19 00:00:00
+Bureau aSint-Roch SA,Sophie,Robin,sophie.robin@bureausaintroch.fr,0033581607278,,64100,bayonne,2024-02-08 00:00:00
+Stduio des Tilleuls,Chloé,Lemaire, chloe66@orange.fr ,05 25 56 84 27,73 rue de la République,75011,PARIS,2025-06-29 00:00:00
+Agence Bellevue,Thomas,Muller,thomas.muller@agencebellevue.fr,07 21 49 50 31,24 rue Pasteur,35000,Rennes,2025-08-10 00:00:00
+Pharmacie des Remparts,Sébastien,Andrieu,sebastien.andrieu@pharmaciedesremparts.com,740561258,,29200,BREST,2024-02-25 00:00:00
+SAS agence lumière,Mathieu,Rousseau,mathieu.rousseau@agencelumiere.com,587935025,25 rue Pasteur,13006,MARSEILLE,2023-09-28 00:00:00
+Maison Clairval (SA),Mathieu,Michel,mathieu.michel@maisonclairval.com,714104211,22 avenue Jean Jaurès,33000,Bordeaux,2026-04-12 00:00:00
+Brasserie Beausejour,Olivier,Chevalier,olivier.chevalier@brasseriebeausejour.fr,09 25 62 93 78,55 chemin des Vignes,74000,Annecy,2025-11-05 00:00:00
+Bureau Des Remparts (SARL),Mehdi,Benali,mehdi.benali@bureaudesremparts.com,0782951669,30 chemin des Vignes,33000,BORDEAUX,2024-05-23 00:00:00
+Transports des Vignes (SARL),Manon,Perrin,manon40@free.fr,0033722726281,72 avenue Jean Jaurès,37000,TOURS,2024-03-21 00:00:00
+CABINET DU LAC (SASU),Yanis,Mercier,yanis50@gmail.com,09 55 50 36 97,50 chemin des Vignes,9100,pamiers,2024-10-30 00:00:00
+SASU Pharmacie d uPort,Léa,Perrin,lea.perrin@pharmacieduport.fr,0033340960608,74 avenue Jean Jaurès,5000,Gap,2023-11-10 00:00:00
+Domaine des Arts SASU,Yanis,Gauthier,yanis.gauthier@domainedesarts.fr,440076170,20 boulevard Victor Hugo,33000,BORDEAUX,2025-10-07 00:00:00
+Cave Horizon,Romain,Bernard,romain.bernard@cavehorizon.fr,02 35 53 83 38,26 rue Nationale,13006,Marseille,2023-09-29 00:00:00
+SARL   Boulangerie des Arts ,Pauline,Moreau,pauline.moreau@boulangeriedesarts.fr,06 73 89 07 40,7 chemin des Vignes,69003,lyon,2026-02-14 00:00:00
+SARL fromagerie des remparts,Olivier,Bonnet,olivier.bonnet@fromageriedesremparts.fr,0244132844,6 place du Marché,35000,Rennes,2024-08-31 00:00:00
+  Les Jardins Beauséjour  SAS,Inès,Muller,ines.muller@lesjardinsbeausejour.fr,976890159,86 rue Nationale,9100,Pamiers,2025-05-27 00:00:00
+boulangerie bellevue EURL,Damien,Durand,damien.durand@boulangeriebellevue.com,02 25 88 10 53,69 rue des Écoles,67000,strasbourg,2025-04-15 00:00:00
+Ferme SainteA-nne SAS,Sarah,Andrieu,sarah44@laposte.net,0617550517,85 rue de la République,6000,Nice,2024-10-31 00:00:00
+  Clinique des Tilleuls  SARL,Nadia,Bonnet,nadia.bonnet@cliniquedestilleuls.com,+33 1 43 91 91 62,,37000,Tours,2024-12-23 00:00:00
+CLINIQUE MONTCLAIR,Olivier,Benali,olivier98@free.fr,0033340474354,,02100,SAINT-QUENTIN,2026-03-06 00:00:00
+  Studio Lumière ,Hugo,Chevalier,hugo.chevalier@studiolumiere.com,469473114,12 avenue de la Gare,67000,STRASBOURG,2024-07-29 00:00:00
+Menuiserie Motnclair,Karim,Morel,karim.morelmenuiseriemontclair.fr,0621684349,4 chemin des Vignes,31000,TOULOUSE,2024-07-08 00:00:00
+SARL Cave du Port,Manon,Bonnet, manon.bonnet@caveduport.com ,330476546,113 chemin des Vignes,75011,Paris,2025-01-09 00:00:00
+pharmacie du lac SAS,Léa,Simon,lea.simon@pharmaciedulac.fr,617965629,32 boulevard Victor Hugo,64100,BAYONNE,2024-08-31 00:00:00
+SASU Brasserie des Tilleuls,Hugo,Laurent,hugo.laurent@brasseriedestilleuls.com,+33 2 89 77 11 96,113 rue de la République,09100,pamiers,2023-12-16 00:00:00
+  Boulangerie Montclair ,Laura,Rousseau,laura.rousseau@boulangeriemontclair.fr,0033114764073,13 place du Marché,5000,GAP,2023-03-16 00:00:00
+Boulangerie Fontvieille SASU,Aurélie,Benali,aurelie.benali@boulangeriefontvieille.com,03 42 34 39 87,20 rue des Écoles,35000,Rennes,2026-04-21 00:00:00
+Clinique des Vignes,Claire,Dubois,claire85@gmail.com,04.36.37.87.98,,64100,BAYONNE,2026-05-15 00:00:00
+CAVE CLAIRVAL (SA),Céline,Perrin,celine.perrin@caveclairval.fr,0033649810917,71 boulevard Victor Hugo,5000,gap,2025-06-27 00:00:00
+Atelier Des Arts,Claire,Faure,claire.faure@atelierdesarts.fr,03 90 28 05 10,,13006,Marseille,2024-03-28 00:00:00
+  Clinique du Lac ,Chloé,Lambert,chloe.lambert@cliniquedulac.com,0033244180046,,74000,annecy,2025-03-05 00:00:00
+Ferme Horizon,Karim,Lambert,karim.lambert@fermehorizon.com,0477759488,97 rue des Écoles,69003,Lyon,2024-08-03 00:00:00
+SASU Atelier Montclair,Aurélie,Roux,aurelie.roux@ateliermontclair.fr,182767058,44 rue Pasteur,35000,rennes,2024-09-19 00:00:00
+Transports des Arts,Sébastien,Blanc,sebastien.blanc@transportsdesarts.fr,0033764246656,,59000,Lille,2024-07-17 00:00:00
+SA Librairie du Parc,Nadia,Simon,nadia.simon@librairieduparc.fr,0772929484,5 rue Pasteur,6000,NICE,2025-06-09 00:00:00
+Femre de la Gare,Lucas,Girard,lucas.girard@fermedelagare.fr,0033775881915,45 avenue de la Gare,29200,brest,2023-12-21 00:00:00
+Cave du Parc SARL,Nicolas,Rousseau, nicolas.rousseau@caveduparc.com ,0033739330006,66 rue Nationale,75011,PARIS,2025-06-16 00:00:00
+BOULANGERIE DU MARCHÉ,Claire,Fontaine,claire.fontaine@boulangeriedumarche.fr,06.63.89.39.75,8 rue Nationale,21000,DIJON,2023-12-18 00:00:00
+Fromagerie du Marché,Nadia,Henry,nadia.henry@fromageriedumarche.com,09.21.83.81.88,29 rue du Moulin,1000,Bourg-en-Bresse,2024-09-25 00:00:00
+MAISON DU PARC SASU,Julien,Simon,julien.simon@maisonduparc.com,0176428886,54 avenue de la Gare,44000,NANTES,2025-01-22 00:00:00
+imprimerie du parc,Nadia,Bernard,nadia.bernard@imprimerieduparc.com,0033663545076,11 rue Pasteur,34000,montpellier,2024-05-18 00:00:00
